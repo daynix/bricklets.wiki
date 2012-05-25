@@ -34,6 +34,7 @@ VSLinux is a solution for Linux code developers that prefer to use Microsoft Vis
 
 1.   Install required components
  *   Windows machine
+
   *   Install Perl interpreter on your Windows machine (tested with ActivePerl: http://www.activestate.com/activeperl)
   *   Install PuTTY package (http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) on your Windows machine
   *   Put Plink to @%WINDIR%@ (or some other folder in @%PATH%@)
