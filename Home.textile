@@ -6,7 +6,7 @@ We are a software development company. We write a lot of code every day and we w
 We believe we are not alone and there are others who do the same. Our initiative is to share what we have and collaborate with others who may want to share as well. The code is licensed under 3-clause BSD license which is pretty permissive, so everyone may use published Bricklets virtually any way and anywhere.
 
 All ideas, recommendations, bug-fixes and submissions are highly welcome.
-Reach us at bricklets@daynix.com
+Reach us at "bricklets@daynix.com":mailto:bricklets@daynix.com
 
 Best Regards,
-Daynix team (www.daynix.com)
+Daynix team ("www.daynix.com":http://www.daynix.com)
