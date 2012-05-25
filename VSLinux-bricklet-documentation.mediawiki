@@ -31,15 +31,16 @@ VSLinux is a solution for Linux code developers that prefer to use Microsoft Vis
 
 === Step-by-step guide on VSLinux bricklet integration ===
 
-# Install required components
-## Windows machine
-### Install Perl interpreter on your Windows machine (tested with ActivePerl: [[http://www.activestate.com/activeperl]])
-### Install PuTTY package ([[http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html]]) on your Windows machine
-### Put Plink to '''%WINDIR%''' (or some other folder in '''%PATH%''')
-## Linux machine
-### Install and configure '''sshd''' server
-### Install and configure '''samba''' server
-# Set up public key authentication:
+==== Install required components ====
+===== Windows machine =====
+# Install Perl interpreter on your Windows machine (tested with ActivePerl: [[http://www.activestate.com/activeperl]])
+# Install PuTTY package ([[http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html]]) on your Windows machine
+# Put Plink to '''%WINDIR%''' (or some other folder in '''%PATH%''')
+===== Linux machine =====
+# Install and configure '''sshd''' server
+# Install and configure '''samba''' server
+
+==== Setup public key authentication ====
 ## Connect once to your Linux machine using '''Plink/PuTTY''' with the SSH protocol to add it to list of known hosts (issue from Windows command line (cmd): '''plink [you_build_server_addr_or_name]''')
 ## Generate and import SSH key:
 ### On your Linux machine:
