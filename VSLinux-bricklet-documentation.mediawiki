@@ -14,6 +14,7 @@ VSLinux is a solution for Linux code developers that prefer to use Microsoft Vis
 === VSLinux usage scenario: ===
 
 # Development setup consists of two nodes:
+
 ** Development computer with Windows and Visual Studio installed
 ** Build computer with Linux installed
 # Source tree resides on Linux machine and is exposed to the Windows Machine by the means of Samba server
