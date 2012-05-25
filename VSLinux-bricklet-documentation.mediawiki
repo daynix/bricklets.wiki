@@ -33,8 +33,8 @@ VSLinux is a solution for Linux code developers that prefer to use Microsoft Vis
 
 # Install required components
 ## Windows machine
-### Install Perl interpreter on your Windows machine (tested with ActivePerl: http://www.activestate.com/activeperl)
-### Install PuTTY package (http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) on your Windows machine
+### Install Perl interpreter on your Windows machine (tested with ActivePerl: [[http://www.activestate.com/activeperl]])
+### Install PuTTY package ([[http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html]]) on your Windows machine
 ### Put Plink to '''%WINDIR%''' (or some other folder in '''%PATH%''')
 ## Linux machine
 ### Install and configure '''sshd''' server
@@ -43,7 +43,7 @@ VSLinux is a solution for Linux code developers that prefer to use Microsoft Vis
 ## Connect once to your Linux machine using '''Plink/PuTTY''' with the SSH protocol to add it to list of known hosts (issue from Windows command line (cmd): '''plink [you_build_server_addr_or_name]''')
 ## Generate and import SSH key:
 ### On your Linux machine:
-#### change into the ~/.ssh directory (you may have to create this folder if it does not exist, verify that access mask for this folder in 700, i.e. run '''chmod 700 ~/.ssh''')
+#### change into the '''~/.ssh''' directory (you may have to create this folder if it does not exist, verify that access mask for this folder in 700, i.e. run '''chmod 700 ~/.ssh''')
 #### open the file '''~/.ssh/authorized_keys''' with your favorite editor (you may have to create this file if this is the first key you have put in it).
 ###  On your Windows machine:
 #### Launch '''PuTTYgen''' application
