@@ -67,8 +67,8 @@ VSLinux is a solution for Linux code developers that prefer to use Microsoft Vis
 ### '''NMakeBuildCommandLine''' defines command for Visual Studio "build project" action
 ### '''NMakeCleanCommandLine''' defines command for Visual Studio "clean project" action
 ### '''NMakeReBuildCommandLine''' defines command for Visual Studio "rebuild project" action
+## Optionally customize set of Visual Studio build configurations being generated
+### See file '''VSLinux/dnx_list_files.buildcfg''' for description of build configuration definition syntax
 ## Run '''make vcxproj''' on Linux or '''VSLinux/_make_vcxproj.bat''' on Windows to create Visual Studio project file
 ## Re-run project creation command each time you added files to source tree or just make a clean repository clone
-## Optionally set of Visual Studio build configurations being generated may be customized
-### See file '''VSLinux/dnx_list_files.buildcfg''' for description of build configuration definition syntax
-### Project file must be recreated after configuration set changed
+## Enjoy VSLinux!
