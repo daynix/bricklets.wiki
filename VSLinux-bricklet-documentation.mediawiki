@@ -73,3 +73,10 @@ VSLinux is a solution for Linux code developers that prefer to use Microsoft Vis
 # Run '''make vcxproj''' on Linux or '''VSLinux/_make_vcxproj.bat''' on Windows to create Visual Studio project file
 # Re-run project creation command each time you added files to source tree or just make a clean repository clone
 # Enjoy VSLinux!
+
+=== Future directions ===
+# Native Visual Studio 11 support
+# Create Visual Studio wizard that will perform integration and project creation automatically
+
+=== Known issues ===
+# Visual Studio does not see target file system includes
