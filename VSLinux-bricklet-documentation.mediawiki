@@ -59,7 +59,7 @@ VSLinux is a solution for Linux code developers that prefer to use Microsoft Vis
 # Map your home folder (or other folder that will hold all the source code) on Linux build server as network drive
 # Define '''VSLINUX_SSH_KEY''' environment variable and set it to '''[your_path]\[your_key].ppk'''
 # Define the '''VSLINUX_SSH_USER''' environment variable and set it to your Linux build server username (if it differs from Windows one only, case does matters).
-=== Project Generator Setup ===
+==== Setup Project Generator ====
 # Put bricklet folder '''VSLinux''' to project source tree root
 # Put contents of '''VSLinux/Makefile.template''' file into top-level Makefile
 # Edit file '''VSLinux/dnx_list_files.cfg''' to define which files have to appear in Visual Studio project
