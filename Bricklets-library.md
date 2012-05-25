@@ -1,6 +1,6 @@
 ### Bricklets already published
 
-* **[[VSLinux bricklet documentation|VSLinux]]** - Use Visual Studio for Linux development
+* **[[VSLinux bricklet documentation | VSLinux]]** - Use Visual Studio for Linux development
 
 ### Bricklets we are going to publish
 
