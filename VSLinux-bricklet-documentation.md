@@ -30,16 +30,16 @@ VSLinux is a solution for Linux code developers that prefer to use Microsoft Vis
 *   Script and data templates to create Visual Studio project file for arbitrary source tree
 *   Scripts that initiate build on remote Linux server and transform Linux compiler output into format understood by Visual Studio
 
-h2. Step-by-step guide on bricklet integration
+## Step-by-step guide on bricklet integration
 
-# Install required components
+1.   Install required components
 
-    * Windows machine
+ *   Windows machine
 
-        ** Install Perl interpreter on your Windows machine (tested with ActivePerl: http://www.activestate.com/activeperl)
-        * Install PuTTY package (http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) on your Windows machine
+  *   Install Perl interpreter on your Windows machine (tested with ActivePerl: http://www.activestate.com/activeperl)
+  *   Install PuTTY package (http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) on your Windows machine
 
-            * Put Plink to @%WINDIR%@ (or some other folder in @%PATH%@)
+  *   Put Plink to @%WINDIR%@ (or some other folder in @%PATH%@)
     * Linux machine
 
         * Install and configure @sshd@ server
