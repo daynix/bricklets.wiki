@@ -1,5 +1,3 @@
-## Bricklet architecture and operation
-
 ### What is VSLinux
 
 VSLinux is a solution for Linux code developers that prefer to use Microsoft Visual Studio as code editor. VSLinux provides means to generate Visual Studio project for arbitrary source code tree, initiate builds on remote Linux machines and analyze compilation errors produced by remote system exactly as if it was local build with Microsoft compiler.
