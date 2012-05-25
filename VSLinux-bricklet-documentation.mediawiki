@@ -29,7 +29,7 @@ VSLinux is a solution for Linux code developers that prefer to use Microsoft Vis
 # Script and data templates to create Visual Studio project file for arbitrary source tree
 # Scripts that initiate build on remote Linux server and transform Linux compiler output into format understood by Visual Studio
 
-=== Step-by-step guide on bricklet integration ===
+=== Step-by-step guide on VSLinux bricklet integration ===
 
 # Install required components
 ## Windows machine
