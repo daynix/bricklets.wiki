@@ -31,26 +31,26 @@ VSLinux is a solution for Linux code developers that prefer to use Microsoft Vis
 
 == Step-by-step guide on bricklet integration ==
 
-1.   Install required components
- *   Windows machine
-     -   Install Perl interpreter on your Windows machine (tested with ActivePerl: http://www.activestate.com/activeperl)
-     -   Install PuTTY package (http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) on your Windows machine
-     -   Put Plink to `%WINDIR%` (or some other folder in `%PATH%`)
- *   Linux machine
-        * Install and configure `sshd` server
-        * Install and configure `samba` server
-1.   Set up public key authentication:
- *   Connect once to your Linux machine using `Plink/PuTTY` with the SSH protocol to add it to list of known hosts (issue from Windows command line (cmd): `plink <you_build_server_addr_or_name>`)
- *   Generate and import SSH key:
-     -   On your Linux machine:
-                    +   change into the ~/.ssh directory (you may have to create this folder if it does not exist, verify that access mask for this folder in 700, i.e. run @chmod 700 ~/.ssh@)
-                +   open the file @~/.ssh/authorized_keys@ with your favorite editor (you may have to create this file if this is the first key you have put in it).
-     -   On your Windows machine:
-                +   Launch @PuTTYgen@ application
-                +   generate a SSH-2 RSA key with no key passphrase
-                +   Add the content of PuTTYgen's "Public key for pasting into authorized_keys file" field to the @~/.ssh/authorized_keys@ file on build server.
-                *   Verify that access mask for authorized_keys file is 400 (i.e. run @chmod 400 ~/.ssh/authorized_keys@).
-                *   Save the private key to the file by pressing the "Save private key" data - let's say @<your_path>\<your_key>.ppk@. Answer "Yes" to approve saving the key with no passphrase.
+# Install required components
+## Windows machine
+### Install Perl interpreter on your Windows machine (tested with ActivePerl: http://www.activestate.com/activeperl)
+### Install PuTTY package (http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) on your Windows machine
+### Put Plink to `%WINDIR%` (or some other folder in `%PATH%`)
+## Linux machine
+### Install and configure `sshd` server
+### Install and configure `samba` server
+# Set up public key authentication:
+## Connect once to your Linux machine using `Plink/PuTTY` with the SSH protocol to add it to list of known hosts (issue from Windows command line (cmd): `plink <you_build_server_addr_or_name>`)
+## Generate and import SSH key:
+### On your Linux machine:
+#### change into the ~/.ssh directory (you may have to create this folder if it does not exist, verify that access mask for this folder in 700, i.e. run @chmod 700 ~/.ssh@)
+#### open the file @~/.ssh/authorized_keys@ with your favorite editor (you may have to create this file if this is the first key you have put in it).
+###  On your Windows machine:
+#### Launch @PuTTYgen@ application
+#### Generate a SSH-2 RSA key with no key passphrase
+#### Add the content of PuTTYgen's "Public key for pasting into authorized_keys file" field to the @~/.ssh/authorized_keys@ file on build server.
+#### Verify that access mask for authorized_keys file is 400 (i.e. run @chmod 400 ~/.ssh/authorized_keys@).
+#### Save the private key to the file by pressing the "Save private key" data - let's say @<your_path>\<your_key>.ppk@. Answer "Yes" to approve saving the key with no passphrase.
  *   Prepare Linux build server:
      -   Make your home folder (or other folder that will hold all the source code) accessible via Samba
      -   Define and export @VSLINUX_MAP_ROOT@ environment variable in .bashrc (or similar) file and set it to absolute path of folder that will be mapped as network drive on Windows (~ in most cases)
