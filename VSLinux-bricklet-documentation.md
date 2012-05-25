@@ -11,9 +11,9 @@ VSLinux is a solution for Linux code developers that prefer to use Microsoft Vis
 *   VSLinux is not tied to some specific programming language or build system and may be used in variety of scenarios
 *   VSLinux components integrated once into project and committed/pushed to repository, recent Visual Studio project created with one command on each clone/checkout
 
-h3. VSLinux usage scenario:
+### VSLinux usage scenario:
 
-# Development setup consists of two nodes:
+1   Development setup consists of two nodes:
 
    ** Development computer with Windows and Visual Studio installed
    ** Build computer with Linux installed
