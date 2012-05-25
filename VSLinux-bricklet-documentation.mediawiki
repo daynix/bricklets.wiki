@@ -79,4 +79,4 @@ VSLinux is a solution for Linux code developers that prefer to use Microsoft Vis
 # Create Visual Studio wizard that will perform integration and project creation automatically
 
 === Known issues ===
-# Visual Studio does not see target file system includes
+# Visual Studio does not see target system includes
