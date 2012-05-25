@@ -1,6 +1,6 @@
 ### Bricklets already published
 
-* **[[VSLinux bricklet documentation | VSLinux]]** - Use Visual Studio for Linux development
+* **[[VSLinux|VSLinux bricklet documentation]]** - Use Visual Studio for Linux development
 
 ### Bricklets we are going to publish
 
@@ -11,4 +11,3 @@ However it takes time to prepare each particular bricklet to submission - we hav
 We will publish them one by one as fast as allowed by amount of free time we have.
 
 So, stay tuned...
-
