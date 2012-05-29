@@ -2,6 +2,38 @@
 
 VSLinux is a solution for Linux code developers that prefer to use Microsoft Visual Studio as code editor. VSLinux provides means to generate Visual Studio project for arbitrary source code tree, initiate builds on remote Linux machines and analyze compilation errors produced by remote system exactly as if it was local build with Microsoft compiler.
 
+=== VSLinux bricklet use cases ===
+
+The VSLinux bricklet isn't intended to replace the existing Linux development tools which are good and mature enough we believe.
+
+It's rather a way to allow Windows developers to feel comfortable while making a transition to Linux world.
+
+The "VS for Linux" bricklet should help people used to Visual Studio (or using it due to some environment limitations) to start developing for Linux with no pain.
+
+*   Developers/companies used to develop on Windows making transition/porting to Linux
+They're afraid of Linux, console, vi, emacs and even Eclipse (as they have to learn it) and want to minimize the learning efforts to bring a project on time.
+*   Developers/companies used to/want to use extended VS IDE abilities (Visual Assist and the like)
+It's worth to say, MS Visual Studio is a good IDE. And it brings even more extended by 3rd party add-ons like Visual Assist.
+Indeed, other IDEs provide generally the same features set - although there are people like the way MS Visual Studio does it.
+*   Developers/companies working simultaneously on Windows and Linux projects or projects consist of both Linux and Windows parts.
+As there is no choice but use the MS Visual Studio for Windows, it could be pretty convenient to unify the development environment and use it for Linux as well.
+
+Also, other IDEs implements the same "build-on-remote" functionality developers need and use. For example, Eclipse has the [http://tmober.blogspot.com/2006/11/remote-system-explorer-10-is-released.html Remote System Explorer] plugin does exactly the same. So we don't invent a wheel. Rather, we just bring the same functionality to another common IDE - MS Visual Studio.
+
+Another use case is Linux code browsing and learning.
+
+Imagine, you're developing for the Windows but have to learn the code of a Linux project.
+
+Indeed, you have the LXR allowing you to browse through the source of vanilla Linux kernel. 
+
+But what if you have to work with a customized kernel? BusyBox? Host APD? etc.
+
+It becomes easy with the "VS for Linux" bricklet.
+
+Just download/clone/checkout the code to either Windows or Linux, create a project using our batch or makefile - voila!
+
+Now you just open the generated project with MS Visual Studio and browse the sources. 
+
 === VSLinux bricklet concepts ===
 
 *   VSLinux bricklet is a solution for those who want to write and build Linux code using Microsoft Visual Studio
