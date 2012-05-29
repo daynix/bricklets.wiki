@@ -20,17 +20,9 @@ As there is no choice but use the MS Visual Studio for Windows, it could be pret
 
 Also, other IDEs implements the same "build-on-remote" functionality developers need and use. For example, Eclipse has the [http://tmober.blogspot.com/2006/11/remote-system-explorer-10-is-released.html Remote System Explorer] plugin does exactly the same. So we don't invent a wheel. Rather, we just bring the same functionality to another common IDE - MS Visual Studio.
 
-Another use case is Linux code browsing and learning.
+Another use case is Linux code browsing and learning. Imagine, you're developing for the Windows but have to learn the code of a Linux project. Indeed, you have the LXR allowing you to browse through the source of vanilla Linux kernel. But what if you have to work with a customized kernel? BusyBox? Host APD? etc.
 
-Imagine, you're developing for the Windows but have to learn the code of a Linux project.
-
-Indeed, you have the LXR allowing you to browse through the source of vanilla Linux kernel. 
-
-But what if you have to work with a customized kernel? BusyBox? Host APD? etc.
-
-It becomes easy with the "VS for Linux" bricklet.
-
-Just download/clone/checkout the code to either Windows or Linux, create a project using our batch or makefile - voila!
+It becomes easy with the "VS for Linux" bricklet. Just download/clone/checkout the code to either Windows or Linux, create a project using our batch or makefile - voila!
 
 Now you just open the generated project with MS Visual Studio and browse the sources. 
 
