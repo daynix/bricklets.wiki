@@ -2,6 +2,8 @@
 
 * **[[VSLinux|VSLinux bricklet documentation]]** - Use Visual Studio for Linux development
 
+* **[[LeakMon|LeakMon bricklet documentation]]** - Monitor Allocation and Release of resources in your application
+
 ### Bricklets we are going to publish
 
 We already have a lot of bricklets to publish. Also we continue to develop new and new bricklets to satisfy our needs.
