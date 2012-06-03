@@ -4,6 +4,8 @@
 
 * **[[LeakMon|LeakMon bricklet documentation]]** - Monitor allocation and release of resources in your application
 
+* **[[DUSIX|DUSIX bricklet documentation]]** - Cross Platform OS abstraction Layer
+
 ### Bricklets we are going to publish
 
 We already have a lot of bricklets to publish. Also we continue to develop new and new bricklets to satisfy our needs.
