@@ -7,18 +7,18 @@ As SW developers, we deal a lot with pairs of init/de-init functions. <tt>..._in
 And as SW developers we know writing such functions in plain C is a headache. 
 
 Indeed, the logic is pretty simple here and can be generalized as:
-* an <tt>..._init</tt> function is not more than list of initialization steps one has to perform
-* an corresponding <tt>..._cleanup</tt> function is just a rollback for initialization steps performed by <tt>..._init</tt>
+* an <tt>..._init</tt> function is no more than a list of initialization steps one has to perform
+* the corresponding <tt>..._cleanup</tt> function is just a rollback for initialization steps performed by <tt>..._init</tt>
 
-Although the logic one has to implement is pretty simple there are a lot of code to be written around this logic in order to make the code fail-safe.
+Although the logic one has to implement is pretty simple there's a lot of code to be written around this logic in order to make the code fail-safe.
 
-The CSteps bricklet is intended to take all this headache off you and allow you to be focused on the things really matter - a product you're developing.
+The CSteps bricklet is intended to take all this headache off you and allow you to be focused on things that really matter - a product you're developing.
 
 == CSteps rationale ==
 
 === Problem Description ===
 
-Let's imagine you're developing a module has <tt>..._init</tt> and <tt>..._cleanup</tt> API should initialize and de-initialize a few data members.
+Let's imagine you're developing a module that has <tt>..._init</tt> and <tt>..._cleanup</tt> API should initialize and de-initialize a few data members.
 
 In C language, it would be something like:
 <pre>
