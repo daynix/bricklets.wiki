@@ -1,6 +1,6 @@
 ## What is LeakMon
 
-LeakMon (Leak Monitor) is a small standalone module that allows you to monitor allocation and release of resources in your system. Very little code change is required in existing code base, as little as adding a couple of include directives, and calling LeakMon start/stop functions. By telling LeakMon what functions in your code allocate and release resources, it will tell you of any unreleased resources at the end of its operation and allow you to get a list of all allocated resources at any given moment.
+LeakMon (Leak Monitor) is a small standalone module that allows to monitor allocation and release of resources in application or driver. Very little code change is required in existing code base, as little as adding a couple of include directives, and calling LeakMon start/stop functions. By telling LeakMon what functions in your code allocate and release resources, it will tell you of any unreleased resources at the end of its operation and allow you to get a list of all allocated resources at any given moment.
 Bricklet architecture and operation
 
 ## LeakMon bricklet concepts:
