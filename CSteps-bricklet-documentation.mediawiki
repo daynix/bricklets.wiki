@@ -1,5 +1,7 @@
 == What is CSteps ==
 
+CSteps is a lightweight library intended to allow SW developers to solve the initialization and cleaning up (rollback) correctness issue, providing an ability to simulate and test all the failure scenarious.
+
 As SW developers, we deal a lot with pairs of init/de-init functions. <tt>..._init</tt>/<tt>..._cleanup</tt>, <tt>..._create</tt>/<tt>..._delete</tt>, <tt>..._start</tt>/<tt>..._stop</tt>, <tt>..._on</tt>/<tt>..._off</tt>, <tt>..._register</tt>/<tt>..._unregister</tt>... Sounds familiar? ;-)
 
 And as SW developers we know writing such functions in plain C is a headache. 
