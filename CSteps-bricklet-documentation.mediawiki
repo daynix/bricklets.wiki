@@ -18,7 +18,7 @@ The CSteps bricklet is intended to take all this headache off you and allow you 
 
 === Problem Description ===
 
-Let's imagine you're developing a module that has <tt>..._init</tt> and <tt>..._cleanup</tt> API should initialize and de-initialize a few data members.
+Let's imagine you're developing a module that has <tt>..._init</tt> and <tt>..._cleanup</tt> API that should initialize and de-initialize a few data members.
 
 In C language, it would be something like:
 <pre>
@@ -117,8 +117,8 @@ void my_module_cleanup(struct my_module *m)
 
 Obviously, this code can be re-written using the <tt>goto stepX_error</tt> technique, nested <tt>if</tt>s (with no <tt>goto</tt>) etc. - it's a matter of your taste and habits, but there are common weakness points in all of these approaches:
 * you have to write a lot of code around simple steps - all these checks, flags, etc.
-* you have to be very accurate writing it - once you forget to set a flag and it fails, you at least have a leak
-* you cannot be sure the fallback (<tt>my_module_cleanup</tt>) is correct as usually all the init steps succeed and the rollback doesn't deal with partial cleanup case.
+* you have to be very accurate writing it - once you forget to set a flag and it fails, at the very least, you have a leak 
+* you cannot be sure the fallback (<tt>my_module_cleanup</tt>) is correct as usually all the init steps succeed and the rollback doesn't deal with partial cleanup cases.
 
 === Basic solution idea ===
 
@@ -145,7 +145,7 @@ Thus, for instance, if <tt>fd(...)</tt> and <tt>buffer(...)</tt> succeeded and <
 
 === CSteps in action ===
 
-Let's re-write the <tt>my_module_init</tt> and <tt>my_module_cleanup</tt> using the CSteps bricklet.
+Now, let's re-write <tt>my_module_init</tt> and <tt>my_module_cleanup</tt> using the CSteps bricklet.
 
 <pre>
 struct my_module
@@ -199,21 +199,21 @@ void my_module_cleanup(struct my_module *m)
 }
 </pre>
 
-Voala! :-)
+Voilà! :-)
 
 == CSteps Features ==
 
-Here's the list of features the CSteps bricklet brings you *automatically* among the fact it allows you to write less code. :-)
+Here's the list of features the CSteps bricklet brings you *automatically* along with the fact it allows you to write less code. :-)
 
-So the CSteps:
+So, the CSteps:
 
 # *Controls the Build and Ruin steps execution order*
 #* For Build steps: the steps should be executed the same way they're declared in <tt>DNX_CS_SET_BEGIN/DNX_CS_SET_END</tt> section
 #* For Ruin steps: the steps should be executed in the exactly opposite order
-# *Controls all the Build and Ruin steps are executed*
-#* For Build steps: each step declared has corresponding <tt>DNX_CS_BUILD_STEP</tt> call
-#* For Ruin steps: each step declared has corresponding <tt>DNX_CS_RUIN_STEP</tt> call
-# *Controls Build/Ruin steps are not mixed*
+# *Verifies all the Build and Ruin steps are executed*
+#* For Build steps: each step declared has a corresponding <tt>DNX_CS_BUILD_STEP</tt> call
+#* For Ruin steps: each step declared has a corresponding <tt>DNX_CS_RUIN_STEP</tt> call
+# *Verifies Build/Ruin steps are not mixed*
 #* Build and Ruin steps of the same set (see the <tt>set_name</tt> parameter)
 #* Build steps of different sets (see the <tt>set_name</tt> parameter)
 #* Ruin steps of different sets (see the <tt>set_name</tt> parameter)
@@ -227,11 +227,11 @@ So the CSteps:
 #* Temporary (local) steps only affect the <tt>...init</tt> function itself (for instance, temporary buffer allocation, temporary file creation etc.) - see <tt>DNX_CS_SET_LOCAL</tt> section of <tt>DNX_CS_SET_BEGIN/DNX_CS_SET_END</tt> and <tt>DNX_CS_BUILD_BLOCK_ALWAYS</tt> section of <tt>DNX_CS_BUILD_BLOCK_BEGIN/DNX_CS_BUILD_BLOCK_END</tt>
 # *Simulates failure of any step and checks the rollback sequence* - see <tt>DNX_CS_DECLARE_BUILD_STEP_COUNT/DNX_CS_SET_BUILD_STEP_TO_FAIL/DNX_CS_GET_BUILD_STEP_TO_FAIL</tt> (can be switched off by compilation)
 # *Prints verbose info to allow easy debugging* of <tt>_..init/..cleanup</tt> related problems - see <tt>DNX_CS_LOG_E/DNX_CS_LOG_I/DNX_CS_LOG_X</tt>
-# *Asserts if a problem detected* - see <tt>DNX_ASSERT</tt>
+# *Asserts if a problem is detected* - see <tt>DNX_ASSERT</tt>
 
 == CSteps Implementation notes ==
 
-Well, we don't like macros as many others. :-( And we would more than happy to implement the same functionality with no macros.
+Well, just like everybody else, we don't like macros :-(. And we would be more than happy to implement the same functionality with no macros.
 
 Unfortunately, it's the only way C provides us at the moment...
 
@@ -241,7 +241,7 @@ Unfortunately, it's the only way C provides us at the moment...
 
 Sometimes there're initialization steps that should only be executed in some specific cases.
 
-For example, you may want to have a thread initialized only if the code is running in a server mode.
+For example, you may want to have a thread initialized only if the code is running in server mode.
 
 Here's how it can be written in plain C:
 
@@ -338,7 +338,7 @@ void my_module_cleanup(struct my_module *m)
 
 === Initialization loops ===
 
-Let's say you have to make an initialization in loop.
+Let's say you have to make an initialization in a loop.
 
 For example, you may want to have an array of threads initialized.
 
@@ -457,7 +457,7 @@ void my_module_cleanup(struct my_module *m)
 
 === Temporary (local) initialization steps ===
 
-In some cases, you have to initialize a temporary object (allocate an intermediate buffer, open a file etc.) needed to proceed with the initialization sequence, but should be uninitialized once the <tt>..._init</tt> function exits - no matter it succeeds or fails.
+In some cases, you have to initialize a temporary object (allocate an intermediate buffer, open a file etc.) necessary to proceed with the initialization sequence, but should be uninitialized once the <tt>..._init</tt> function exits - whether it succeeds or fails.
 
 Let's say, for example, you have to initialize an XMLReader object to read configuration parameters on init.
 
@@ -567,4 +567,4 @@ CSteps isn't a magic bullet. It won't and can't solve all the problems in the wo
 
 However, it's a foolproof remedy for all the initialization/rollback correctness issues.
 
-It helps us a lot and, we hope, will help you as well.
+It helps us a lot and hopefully will help you as well.
