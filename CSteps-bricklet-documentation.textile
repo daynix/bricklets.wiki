@@ -1,6 +1,4 @@
-[[CSteps bricklet documentation#FinalThoughts]]
-
-h2(#WhatIsCSteps). What is CSteps
+h2. What is CSteps
 
 As SW developers, we deal a lot with pairs of init/de-init functions. @..._init@/@..._cleanup@, @..._create@/@..._delete@, @..._start@/@..._stop@, @..._on@/@..._off@, @..._register@/@..._unregister@... Sounds familiar? ;-)
 
@@ -561,7 +559,7 @@ h3. Mixed cases
 
 Indeed, you can use the CSteps in even more complex cases. Any combination is possible. You can implement a loop of conditional local steps using the same basic syntax.
 
-h2(#FinalThoughts). Final thoughts
+h2. Final thoughts
 
 CSteps isn't a magic bullet. It won't and can't solve all the problems in the world. :-)
 
