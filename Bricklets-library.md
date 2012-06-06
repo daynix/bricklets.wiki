@@ -2,7 +2,7 @@
 
 * **[[VSLinux|VSLinux bricklet documentation]]** - Use Visual Studio for Linux development
 
-* **[[LeakMon|LeakMon bricklet documentation]]** - Monitor allocation and release of resources in your application
+* **[[LeakMon|LeakMon bricklet documentation]]** - Monitor allocation and release of resources in application or kernel mode driver
 
 * **[[DUSIX|DUSIX bricklet documentation]]** - Cross Platform OS abstraction Layer
 
