@@ -86,10 +86,6 @@ It becomes easy with the "VS for Linux" bricklet. Just download/clone/checkout t
 # Put contents of '''VSLinux/Makefile.template''' file into top-level Makefile
 # Edit file '''VSLinux/dnx_list_files.cfg''' to define which files have to appear in Visual Studio project
 ## See comments inside the file for full file syntax description
-# Optionally edit file '''VSLinux/VS.vcxproj.template''' to define build clean and rebuild commands (if they differ from standard ones)
-## '''NMakeBuildCommandLine''' defines command for Visual Studio "build project" action
-## '''NMakeCleanCommandLine''' defines command for Visual Studio "clean project" action
-## '''NMakeReBuildCommandLine''' defines command for Visual Studio "rebuild project" action
 # Optionally customize set of Visual Studio build configurations being generated
 ## See file '''VSLinux/dnx_list_files.buildcfg''' for description of build configuration definition syntax
 # Run '''make vcxproj''' on Linux or '''VSLinux/_make_vcxproj.bat''' on Windows to create Visual Studio project file
