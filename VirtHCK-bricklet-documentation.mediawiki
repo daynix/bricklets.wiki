@@ -14,7 +14,7 @@ VirtHCK bricklet is a set of Bourne shell scripts for running Microsoft HCK (Har
 * '''images/''' - Directory where VM's images should be located. 
 === Scripts Description ===
 # '''qemu_hck/hck.sh [ st | c1 | c2 ] [ c1 | c2] [ c2 ]'''
-     Main script for VirtHCK environment start up, starts up one Studio and two Client VMs. When started, shows current VirtHCK environment configuration and monitors VMs stratup. Could be executed with parameters which specifies VMs to run:
+:: Main script for VirtHCK environment start up, starts up one Studio and two Client VMs. When started, shows current VirtHCK environment configuration and monitors VMs stratup. Could be executed with parameters which specifies VMs to run:
 * st - Start HCK Studio VM
 * c1 - Start HCK Client 1 VM
 * c2 - Start HCK Client 2 VM
