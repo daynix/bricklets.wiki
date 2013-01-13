@@ -68,6 +68,6 @@ VirtHCK bricklet is a set of Bourne shell scripts for running Microsoft HCK (Har
 # Install test signing certificates (64-bit OSes) by script '''guest_tools/install_cert.bat'''.
 # Install HCK client SW.
 # Run at least one test and verify it passes.
-# Map '''\\HCK-Studio\share''' as a network drive '''(Z:)'''.
+# Map '''\\HCK-Studio\Share''' as a network drive '''(Z:)'''.
 # Create device manager icon on desktop.
 # Pack and put to archive directory.
