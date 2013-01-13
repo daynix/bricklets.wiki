@@ -9,9 +9,9 @@ VirtHCK bricklet is a set of Bourne shell scripts for running Microsoft HCK (Har
 # Run VirtHCK Setup by: '''sudo ./qemu_hck/hck.sh'''.
 # Install Microsoft HCK Studio and Clients software according to Microsoft documentation [http://msdn.microsoft.com/en-us/library/windows/hardware/jj123537.aspx '''Windows HCK Getting Started'''] and following  "Checklist for a new client VM" guidelines.
 === VirtHCK directory tree ===
-'''qemu_hck/''' - Directory for all bricklet scripts, supposed to run in Linux environment.
-'''qemu_hck/guest_tools/''' - Directory for scripts required for Windows guests.
-'''images/''' - Directory where VM's images should be located. 
+* '''qemu_hck/''' - Directory for all bricklet scripts, supposed to run in Linux environment.
+* '''qemu_hck/guest_tools/''' - Directory for scripts required for Windows guests.
+* '''images/''' - Directory where VM's images should be located. 
 === Scripts Description ===
 # qemu_hck/hck.sh [ st | c1 | c2 ] [ c1 | c2] [ c2 ]
 	Main script for VirtHCK environment start up, starts up one Studio and two Client VMs. Could be executed with parameters which specifies VMs to run:
