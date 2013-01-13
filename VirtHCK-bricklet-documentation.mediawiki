@@ -22,7 +22,7 @@ VirtHCK bricklet is a set of Bourne shell scripts for running Microsoft HCK (Har
 : VirtHCK Setup Configuration File required by scripts for environment configuration and VM start up parameters, should be configured accordingly to required HCK setup.
 : Below are listed important configurable variables in order of appearance:
 :# '''UNIQUE_ID=[1-60]''' - Unique ID for current VirtHCK setup, used for creation of most environment instances like: virtual network bridges, virtual NIC MAC addresses, virtual machine UUIDs. Its very important to set this variable with unique number for each running VirtHCK setup in order to avoid system collisions.
-:# '''QEMU_BIN=[/bin/qemu-kvm]''' - full system path to QEMU application
+:# '''QEMU_BIN=[//bin//qemu-kvm]''' - full system path to QEMU application
 :# '''TEST_DEV_TYPE=[network|storage|bootstorage]''' - Defines VM hardware configuration for VirtHCK Clients:
 :## '''network''' - Creates Client VM setup with two VirtIO NICs connected by dedicated virtual network bridge.
 :## '''storage''' - Creates Client VM setup with VirtIO block device configured as secondary storage adapter. Usually used forVirtIO Block Device adapter's drivers installation. 
