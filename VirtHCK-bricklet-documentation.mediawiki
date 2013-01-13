@@ -42,14 +42,14 @@ VirtHCK bricklet is a set of Bourne shell scripts for running Microsoft HCK (Har
 * '''qemu_hck/hck_ctrl_bridge_ifup.sh'''
 :# This script is executed by QEMU, it creates virtual network bridge on host for HCK Studio-Client interconnection.
 * '''qemu_hck/hck_test_bridge_ifup.sh'''
-:# This script is executed by QEMU, it creates virtual network bridge on host for HCK Network card test suite. 
+: This script is executed by QEMU, it creates virtual network bridge on host for HCK Network card test suite. 
 * '''qemu_hck/hck_world_bridge_ifup.sh'''
 :# This script is executed by QEMU, it creates virtual network bridge on host for HCK Studio VM in order to connect it to Internet.
 * '''qemu_hck/guest_tools/run_hck_studio.bat'''
-:# This script should be executed on Windows Studio guest in order to start HCK Studio. It disconnects guest from Internet before HCK Studio run and connects again after Studio exit. Update adapter name parameter accordingly to Device Manager name for WORLD_NET_DEVICE adapter.
+: This script should be executed on Windows Studio guest in order to start HCK Studio. It disconnects guest from Internet before HCK Studio run and connects again after Studio exit. Update adapter name parameter accordingly to Device Manager name for WORLD_NET_DEVICE adapter.
 * '''qemu_hck/guest_tools/enable_world_network.bat'''
 	This script could be executed on Windows Studio guest in order to enable Internet connection during HCK Studio run. Update adapter name parameter accordingly to Device Manager name for WORLD_NET_DEVICE adapter.
 * '''qemu_hck/guest_tools/install_cert.bat''' ''TestCert.cer''
-:# This script should be run with Administrator priveleges and helps to install test certificate on Client VM, it requires certificate file and certmgr.exe console application from WinDDK/WDK in script's directory, certmgr.exe is usually located in:­­­
+: This script should be run with Administrator priveleges and helps to install test certificate on Client VM, it requires certificate file and certmgr.exe console application from WinDDK/WDK in script's directory, certmgr.exe is usually located in:­­­
 ::* ''C:\Program Files (x86)\Windows Kits\8.0\bin\x86 - for 32-bit OS''
 ::* ''C:\Program Files (x86)\Windows Kits\8.0\bin\x64 - for 64-bit OS''
