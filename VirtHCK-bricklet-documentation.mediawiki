@@ -3,22 +3,22 @@ VirtHCK bricklet is a set of Bourne shell scripts for running Microsoft HCK (Har
 === VirtHCK Initial Setup ===
 # Create QEMU VM for Studio (Controller).
 # Create two QEMU VM for VM clients, use '''HCK-Client1''' prefix for first client image and '''HCK-Client2''' for second one. 
-# Checkout VirtHCK bricklet.
-# Move the images created in p.1 p.2 to '''images/''' directory in VirtHCK root.
+# Checkout VirtHCK bricklet to your root directory.
+# Create '''images/''' directory in your root directory and move the images created in p.1 p.2 into it.
 # Update '''STUDIO_IMAGE/CLIENT1_IMAGE/CLIENT2_IMAGE''' variables in '''hck_setup.cfg'''.
-# Run VirtHCK Setup by: '''sudo ./qemu_hck/hck.sh'''.
+# Run VirtHCK Setup by: '''sudo ./VirtHCK/hck.sh'''.
 # Install Microsoft HCK Studio and Clients software according to Microsoft documentation [http://msdn.microsoft.com/en-us/library/windows/hardware/jj123537.aspx '''Windows HCK Getting Started'''] and following  [[VirtHCK-bricklet-documentation#wiki-Checklist_for_a_new_client_VM|Checklist for a new client VM]] guidelines.
-=== VirtHCK directory tree ===
-* '''qemu_hck/''' - Directory for all bricklet scripts, supposed to run in Linux environment.
-* '''qemu_hck/guest_tools/''' - Directory for scripts required for Windows guests.
+=== Directory tree ===
+* '''VirtHCK/''' - Directory of all bricklet's scripts, supposed to run in Linux environment.
+* '''VirtHCK/guest_tools/''' - Directory for scripts required for Windows guests.
 * '''images/''' - Directory where VM's images should be located. 
 === Scripts Description ===
-* '''qemu_hck/hck.sh''' '''''[ st | c1 | c2 ] [ c1 | c2] [ c2 ]'''''
+* '''VirtHCK/hck.sh''' '''''[ st | c1 | c2 ] [ c1 | c2] [ c2 ]'''''
 : Main script for VirtHCK environment start up, starts up one Studio and two Client VMs. When started, shows current VirtHCK environment configuration and monitors VMs stratup. Could be executed with parameters which specifies VMs to run:
 :* st - Start HCK Studio VM
 :* c1 - Start HCK Client 1 VM
 :* c2 - Start HCK Client 2 VM
-* '''qemu_hck/hck_setup.cfg'''
+* '''VirtHCK/hck_setup.cfg'''
 : VirtHCK Setup Configuration File required by scripts for environment configuration and VM start up parameters, should be configured accordingly to required HCK setup.
 : Below are listed important configurable variables in order of appearance:
 :# '''UNIQUE_ID=[1-60]''' - Unique ID for current VirtHCK setup, used for creation of most environment instances like: virtual network bridges, virtual NIC MAC addresses, virtual machine UUIDs. Its very important to set this variable with unique number for each running VirtHCK setup in order to avoid system collisions.
@@ -35,21 +35,21 @@ VirtHCK bricklet is a set of Bourne shell scripts for running Microsoft HCK (Har
 :# '''WORLD_NET_DEVICE=[e1000|rtl8139|virtio-net-pci]''' - Set type of NIC for Studio/Client VM by which it connected to Internet. 
 :# '''CTRL_NET_DEVICE=[e1000|rtl8139|virtio-net-pci]''' - Set type of NIC for Studio/Client VM by which it attached to internal network dedicated for Studio-Client interconnection.
 :# '''STUDIO_EXTRA/CLIENT1_EXTRA/CLIENT2_EXTRA''' - Variables used for extra VM settings, like CD-ROM attachment, alternate BIOS image path, etc.
-* '''qemu_hck/run_hck_studio.sh'''
+* '''VirtHCK/run_hck_studio.sh'''
 : This script is executed from '''hck.sh''' and starts up Studio VM, which configured accordingly to settings from '''hck_setup.cfg'''.
-* '''qemu_hck/run_hck_client.sh'''
+* '''VirtHCK/run_hck_client.sh'''
 : This script is executed from '''hck.sh''' and starts up Client VMs, which configured accordingly to settings from '''hck_setup.cfg'''.
-* '''qemu_hck/hck_ctrl_bridge_ifup.sh'''
+* '''VirtHCK/hck_ctrl_bridge_ifup.sh'''
 : This script is executed by QEMU, it creates virtual network bridge on host for HCK Studio-Client interconnection.
-* '''qemu_hck/hck_test_bridge_ifup.sh'''
+* '''VirtHCK/hck_test_bridge_ifup.sh'''
 : This script is executed by QEMU, it creates virtual network bridge on host for HCK Network card test suite. 
-* '''qemu_hck/hck_world_bridge_ifup.sh'''
+* '''VirtHCK/hck_world_bridge_ifup.sh'''
 : This script is executed by QEMU, it creates virtual network bridge on host for HCK Studio VM in order to connect it to Internet.
-* '''qemu_hck/guest_tools/run_hck_studio.bat'''
+* '''VirtHCK/guest_tools/run_hck_studio.bat'''
 : This script should be executed on Windows Studio guest in order to start HCK Studio. It disconnects guest from Internet before HCK Studio run and connects again after Studio exit. Update adapter name parameter accordingly to Device Manager name for '''WORLD_NET_DEVICE''' adapter from '''run_hck_studio.hck'''.
-* '''qemu_hck/guest_tools/enable_world_network.bat'''
+* '''VirtHCK/guest_tools/enable_world_network.bat'''
 : This script could be executed on Windows Studio guest in order to enable Internet connection during HCK Studio run. Update adapter name parameter accordingly to Device Manager name for '''WORLD_NET_DEVICE''' adapter from '''run_hck_studio.hck'''.
-* '''qemu_hck/guest_tools/install_cert.bat''' '''''TestCert.cer'''''
+* '''VirtHCK/guest_tools/install_cert.bat''' '''''TestCert.cer'''''
 : This script should be run with Administrator priveleges and helps to install test certificate on Client VM, it requires certificate file and '''certmgr.exe''' console application from WinDDK/WDK in script's directory, '''certmgr.exe''' is usually located in:­­­
 ::* ''C:\Program Files (x86)\Windows Kits\8.0\bin\x86 - for 32-bit OS''
 ::* ''C:\Program Files (x86)\Windows Kits\8.0\bin\x64 - for 64-bit OS''
