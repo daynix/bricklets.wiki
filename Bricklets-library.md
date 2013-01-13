@@ -8,6 +8,8 @@
 
 * **[[CSteps|CSteps bricklet documentation]]** - Forget about initialization/cleaning up correctness issues
 
+* **[[VirtHCK|VirtHCK bricklet documentation]]** - QEMU-KVM Virtual environment for Microsoft HCK tests
+
 ### Bricklets we are going to publish
 
 We already have a lot of bricklets to publish. Also we continue to develop new and new bricklets to satisfy our needs.
