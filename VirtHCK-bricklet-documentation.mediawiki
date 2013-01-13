@@ -40,11 +40,11 @@ VirtHCK bricklet is a set of Bourne shell scripts for running Microsoft HCK (Har
 * '''qemu_hck/run_hck_client.sh'''
 : This script is executed from hck.sh and starts up Client VMs, which configured accordingly to settings from hck_setup.cfg.
 * '''qemu_hck/hck_ctrl_bridge_ifup.sh'''
-:# This script is executed by QEMU, it creates virtual network bridge on host for HCK Studio-Client interconnection.
+: This script is executed by QEMU, it creates virtual network bridge on host for HCK Studio-Client interconnection.
 * '''qemu_hck/hck_test_bridge_ifup.sh'''
 : This script is executed by QEMU, it creates virtual network bridge on host for HCK Network card test suite. 
 * '''qemu_hck/hck_world_bridge_ifup.sh'''
-:# This script is executed by QEMU, it creates virtual network bridge on host for HCK Studio VM in order to connect it to Internet.
+: This script is executed by QEMU, it creates virtual network bridge on host for HCK Studio VM in order to connect it to Internet.
 * '''qemu_hck/guest_tools/run_hck_studio.bat'''
 : This script should be executed on Windows Studio guest in order to start HCK Studio. It disconnects guest from Internet before HCK Studio run and connects again after Studio exit. Update adapter name parameter accordingly to Device Manager name for WORLD_NET_DEVICE adapter.
 * '''qemu_hck/guest_tools/enable_world_network.bat'''
