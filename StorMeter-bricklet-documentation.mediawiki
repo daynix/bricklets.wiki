@@ -1,0 +1,43 @@
+=== Terminology Used ===
+* '''Host''' ('''host system''', '''host operating system''') - the primary & first installed operating system.
+* '''Guest''' ('''guest system''', '''guest operating system''') - a virtual guest or virtual machine (VM) that is installed under the '''host operating system'''.
+=== About StorMeter bricklet ===
+StorMeter bricklet is a Perl script for running '''IOMeter''' tool for '''Guest''' storage devices performance measuring and comparison. It collects the performance statistics for different scenarios and exposes it in convenient and easily comparable form.
+=== StorMeter functionality ===
+* Platforms supported
+** '''Guests''' running on a Linux Host
+*: '''NOTE''': '''Guests''' running on a Windows Hosts are not supported at the moment due to lack of [http://linux.die.net/man/1/sar sar] Windows port
+* Measures performance of a storage adapter/disk in following scenarios:
+** Sequential read
+** Sequential write
+** Randomized read
+** Randomized write
+* Performs tests for different transfer lengths from 512 to 65536 bytes
+* For each test measures data transfer speed and CPU utilization
+* Compare given results with other storage adapters
+=== External Tools used ===
+* [http://www.iometer.org/ IOMeter]
+* [http://linux.die.net/man/1/sar sar]
+=== Measurement approach ===
+* Measurements are performed separately for each device
+* For each measurement session system is configured to work with '''same physical''' '''''raw''''' disk image on host file system
+* IO load and bandwidth measurements performed using '''StorMeter.pl''' script
+* CPU load measurements are performed by <tt>sar</tt> application running on the '''Host'''
+* No additional activities are allowed on the '''Host'''
+* No other '''Guests''' should be running on the same '''Host'''
+=== Measurement on Windows Guest systems ===
+* Install [http://www.activestate.com/activeperl/downloads Active Perl Community Edition]
+* Run '''StorMeter.pl''' script on guest OS: <pre>StorMeter.pl <disk>: <results file></pre>
+* Run '''sar''' on '''Host OS" (per second CPU utilization sampling): <pre>sar -u 1 | tee <results file></pre>
+* Upon '''StorMeter.pl''' process completion stop '''sar''' manually
+=== Measurement on Linux Guest systems === 
+On Linux system distributed semi-automatic scheme is used.
+IoMeter GUI runs on a '''''helper''''' Windows machine, IoMeter server component (so called <tt>dynamo</tt>) runs on guest Linux system
+* Download [http://www.iometer.org/doc/downloads.html IoMeter sources] and compile <tt>dynamo</tt> server for Linux
+* Run '''StorMeter.pl''' script on the '''''helper''''' Windows machine: <pre>StorMeter.pl <target device name> <results file></pre>
+* Run compiled <tt>dynamo</tt> server '''as root''' with following options <pre>dynamo -i <IP of machine running IoMeter GUI> -m <Local machine IP visible from GUI machine></pre>
+* In IoMeter GUI choose appropriate guest Linux machine from managers list and select appropriate device from targets list
+* Press '''Start Tests''' button (the one with flag icon)
+* Run '''sar''' on '''Host OS''' (per second CPU utilization sampling): <pre>sar -u 1 | tee <results file></pre>
+* Upon IoMeter tests completion close IoMeter GUI manually
+* Upon '''StorMeter.pl''' process completion stop '''sar''' manually
