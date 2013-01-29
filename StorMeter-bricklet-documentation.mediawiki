@@ -18,6 +18,11 @@ StorMeter bricklet is a Perl script for running '''IOMeter''' tool for '''Guest'
 === External Tools used ===
 * [http://www.iometer.org/ IOMeter]
 * [http://linux.die.net/man/1/sar sar]
+=== StorMeter script adjustments ===
+* You may have to adjust IOMeter installation path within the '''StorMeter.pl''':
+<code lang="perl">
+my $iometer_path_name     = "C:\\Program Files (x86)\\Iometer.org\\Iometer 2006.07.27\\Iometer.exe";
+</code>
 === Measurement approach ===
 * Measurements are performed separately for each device
 * For each measurement session system is configured to work with '''same physical''' '''''raw''''' disk image on host file system
