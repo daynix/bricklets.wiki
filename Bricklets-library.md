@@ -10,6 +10,8 @@
 
 * **[[VirtHCK|VirtHCK bricklet documentation]]** - QEMU-KVM Virtual environment for Microsoft HCK tests
 
+* **[[StorMeter|StorMeter bricklet documentation]]** - Perl script for Guest storage devices performance measuring and comparison
+
 ### Bricklets we are going to publish
 
 We already have a lot of bricklets to publish. Also we continue to develop new and new bricklets to satisfy our needs.
