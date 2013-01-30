@@ -23,6 +23,7 @@ StorMeter bricklet is a Perl script for running '''IOMeter''' tool for '''Guest'
 <code lang="perl">
 my $iometer_path_name     = "C:\\Program Files (x86)\\Iometer.org\\Iometer 2006.07.27\\Iometer.exe";
 </code>
+
 * Read/Write test configuration
 <code lang="perl">
 my %ReadPercentages = ("R" => 100, "W" => 0);
