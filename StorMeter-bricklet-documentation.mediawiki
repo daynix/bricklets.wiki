@@ -19,45 +19,42 @@ StorMeter bricklet is a Perl script for running '''IOMeter''' tool for '''Guest'
 * [http://www.iometer.org/ IOMeter]
 * [http://linux.die.net/man/1/sar sar]
 === StorMeter script adjustments ===
-* IOMeter installation path
+==== IOMeter installation path ====
 <code lang="perl">
 my $iometer_path_name     = "C:\\Program Files (x86)\\Iometer.org\\Iometer 2006.07.27\\Iometer.exe";
 </code>
-
-* Read/Write test configuration
+==== Read/Write test configuration ====
 <code lang="perl">
 my %ReadPercentages = ("R" => 100, "W" => 0);
 </code>
-:: The numerical value specifies '''''% Read''''' - the percentage of accesses that are reads rather than writes. For more detailed information, see [http://www.iometer.org/doc/documents.html IOMeter Documentation]
 
-* Buffer sizes to be tested (bytes)
+The numerical value specifies '''''% Read''''' - the percentage of accesses that are reads rather than writes. For more detailed information, see [http://www.iometer.org/doc/documents.html IOMeter Documentation]
+
+==== Buffer sizes to be tested (bytes) ====
 <code lang="perl">
 my @BufferSizes =     ( 512, 1024, 2048, 4096, 8192, 16384, 32768, 65536 );
 </code>
 
-* Randomness Percentage
+==== Randomness Percentage ====
 <code lang="perl">
 my %RandomnessPercentages = ( "Rand" => 100, "Seq" => 0 );
 </code>
-:: The numerical value specifies '''''% Random''''' - the percentage of accesses that are random-access rather than sequential. For more detailed information, see [http://www.iometer.org/doc/documents.html IOMeter Documentation]
 
-* Test Duration (hours, minutes, seconds)
+The numerical value specifies '''''% Random''''' - the percentage of accesses that are random-access rather than sequential. For more detailed information, see [http://www.iometer.org/doc/documents.html IOMeter Documentation]
+==== Test Duration (hours, minutes, seconds) ====
 <code lang="perl">
 my $RunTimeH       =   0;
 my $RunTimeM       =   0;
 my $RunTimeS       =  30;
 </code>
-
-* Time before the measurements start (seconds)
+==== Time before the measurements start (seconds) ====
 <code lang="perl">
 my $RampUpTimeS    =  10;
 </code>
-
-* Size of file to be tested (MBytes)
+==== Size of file to be tested (MBytes) ====
 <code lang="perl">
 my $TestFileSizeMb = 512;
 </code>
-
 === Measurement approach ===
 * Measurements are performed separately for each device
 * For each measurement session system is configured to work with '''same physical''' '''''raw''''' disk image on host file system
