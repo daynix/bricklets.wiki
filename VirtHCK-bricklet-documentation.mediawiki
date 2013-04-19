@@ -55,12 +55,12 @@ VirtHCK bricklet is a set of Bourne shell scripts for running Microsoft HCK (Har
 ::* ''C:\Program Files (x86)\Windows Kits\8.0\bin\x64 - for 64-bit OS''
 === Checklist for a new client VM ===
 # Install a pair of VMs with target OS (VMs to be installed separately, not copied).
-# Set IP addresses for control adapters (Client 1 - *192.168.100.2*, *Client 2 - 192.168.100.3*).
+# Set IP addresses for control adapters (Client 1 - '''192.168.100.2''', '''Client 2 - 192.168.100.3''').
 # Disable windows firewall.
 # Make all network connections work/private.
 # Disable windows update.
 # Rename control network '''Control_e1000'''.
-# Rename computers (Client 1 - *CL1-<OS>*, Client 2 - *CL2-<OS>*).
+# Rename computers (Client 1 - '''CL1-<OS>''', Client 2 - '''CL2-<OS>''').
 # Activate computers (Uncomment variable '''WORLD_NET_IFACE''' in '''run_hck_client.sh''' script to give client machines access to the Internet).
 # Enable automatic reboot and kernel memory dump on bugcheck.
 # Disable screen savers, auto-locking etc.
