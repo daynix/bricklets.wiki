@@ -71,3 +71,7 @@ VirtHCK bricklet is a set of Bourne shell scripts for running Microsoft HCK (Har
 # Map '''\\HCK-Studio\Share''' as a network drive '''(Z:)'''.
 # Create device manager icon on desktop.
 # Pack and put to archive directory.
+=== Test Requirements and Recommendations ===
+: '''storage:'''
+:# VM Client image should be at least 30GB.
+:# HCK "Crashdump Support Test" requires Client VM internet connection in order to load debug symbols
