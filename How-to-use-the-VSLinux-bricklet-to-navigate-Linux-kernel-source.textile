@@ -1,0 +1,61 @@
+h2. VSLinux for Linux Kernel
+
+Although the Linux Kernel is a big and very complex project, the [[VSLinux|VSLinux bricklet documentation]] allows one to use Microsoft Visual Studio as Linux Kernel IDE.
+
+Not getting into the reasons why would someone want to do so, this article focuses on technical details.
+
+h2. Credits
+
+We learned a lot from "HowTo use the CDT to navigate Linux kernel source":http://wiki.eclipse.org/HowTo_use_the_CDT_to_navigate_Linux_kernel_source by Corey Ashford (cjashfor@us.ibm.com) and Nicholas Walton (nicholas.walton@gmail.com).
+
+h2. VSLinux Configuration
+
+h3. Configuration required
+
+Actually, we're going to replicate the "Eclipse CDT setup":http://wiki.eclipse.org/HowTo_use_the_CDT_to_navigate_Linux_kernel_source mentioned above for the MSVC IDE using the [[VSLinux|VSLinux bricklet documentation]].
+
+The steps are:
+
+* to add @include/generated/autoconf.h@ to the Built-In Includes list
+* to add the following folders to the Include Folders list:
+** @arch/architecture/include@
+** @include@
+** @include/uapi@
+* to define @__KERNEL__=1@
+* to remove irrelevant @arch/*@ folders
+
+So, here's how it looks for *@x86@*.
+
+h3. @dnx_list_files.cfg@
+
+<pre>
+SHOW .*\.[ch]$
+SHOW .*\.cc$
+SHOW .*\.sh$
+SHOW .*\.awk$
+SHOW .*\.pl$
+SHOW .*\.config$
+SHOW .*AUTHORS$
+SHOW .*ChangeLog$
+SHOW .*COPYING$
+SHOW .*INSTALL$
+SHOW .*Makefile\.*
+SHOW .*Kbuild$
+SHOW configure\.ac$
+SHOW .*VSLinux.*$
+HIDE .*\.git\\.*
+HIDE .*\.mod.c$
+HIDE arch(?!\\x86)\\.*
+HIDE .*\\arch(?!\\x86)\\.*
+</pre>
+
+h3. @dnx_list_files.buildcfg@
+
+<pre>
+make.build    = make all
+make.rebuild  = make clean all
+make.clean    = make clean
+make.defines  = __KERNEL__=1
+make.includes = $(ProjectDir)\include\generated\autoconf.h
+make.inc_dirs = $(ProjectDir)\arch\x86\include;$(ProjectDir)\include;$(ProjectDir)\include\uapi
+</pre>
