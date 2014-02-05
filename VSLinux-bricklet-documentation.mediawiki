@@ -83,12 +83,11 @@ It becomes easy with the "VS for Linux" bricklet. Just download/clone/checkout t
 # Define the '''VSLINUX_SSH_USER''' environment variable and set it to your Linux build server username (if it differs from Windows one only, case does matters).
 ==== Setup Project Generator ====
 # Put bricklet folder [https://github.com/daynix/bricklets/tree/master/VSLinux '''VSLinux'''] to project source tree root
-# Put contents of '''VSLinux/Makefile.template''' file into top-level Makefile
 # Edit file '''VSLinux/dnx_list_files.cfg''' to define which files have to appear in Visual Studio project
 ## See comments inside the file for full file syntax description
 # Optionally customize set of Visual Studio build configurations being generated
 ## See file '''VSLinux/dnx_list_files.buildcfg''' for description of build configuration definition syntax
-# Run '''make vcxproj''' on Linux or '''VSLinux/_make_vcxproj.bat''' on Windows to create Visual Studio project file
+# Run '''make -f VSLinux/Makefile.template vcxproj''' on Linux or '''VSLinux/_make_vcxproj.bat''' on Windows to create Visual Studio project file
 # Re-run project creation command each time you added files to source tree or just make a clean repository clone
 # Enjoy VSLinux!
 
