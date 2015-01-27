@@ -89,4 +89,4 @@ VirtHCK bricklet is a set of Bourne shell scripts for running Microsoft HCK (Har
 :# If "Disk Stress" or/and "Disk Verification" tests fails with Performance counters warnings on Client. Update registry performance counters values, run in admin command prompt next two commands:
    lodctr /r
    lodctr /q
-:# If "DP WLK - Hot-Add - Device Test" fails with "Interface GUID_DEVINTERFACE_BUSENUM_TOASTER is not registered" error see this link for resolution: https://social.msdn.microsoft.com/Forums/windowsdesktop/en-US/e129f9aa-6804-4927-a322-cb9ae8f354fa/dp-wlk-hotadd-device-test-verify-driver-support-for-hotadd-cpu-test-fails-on-server2012r2?forum=whck
+:# If "DP WLK - Hot-Add - Device Test" fails with "Interface GUID_DEVINTERFACE_BUSENUM_TOASTER is not registered" error see this link for resolution: [[https://social.msdn.microsoft.com/Forums/windowsdesktop/en-US/e129f9aa-6804-4927-a322-cb9ae8f354fa/dp-wlk-hotadd-device-test-verify-driver-support-for-hotadd-cpu-test-fails-on-server2012r2?forum=whck]]
