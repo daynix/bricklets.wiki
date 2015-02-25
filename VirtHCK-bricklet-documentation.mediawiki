@@ -85,7 +85,7 @@ VirtHCK bricklet is a set of Bourne shell scripts for running Microsoft HCK (Har
 # Pack and put to archive directory.
 === Test Requirements and Recommendations ===
 
-:# Set '''UNSAFE_CACHE=on''' for fast '''VM''' installation from '''iso''' '''Note''', if host fail during installation with '''UNSAFE_CACHE=on''' it might end with corrupted '''VM''' image.
+:# Set '''UNSAFE_CACHE=on''' for fast '''VM''' installation from '''iso'''. Note, if host fail during installation with '''UNSAFE_CACHE=on''' it might end with corrupted '''VM''' image.
 : '''storage:'''
 :# VM Client image should be at least 30GB.
 
