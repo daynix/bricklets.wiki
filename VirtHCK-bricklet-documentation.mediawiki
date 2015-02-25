@@ -86,6 +86,8 @@ VirtHCK bricklet is a set of Bourne shell scripts for running Microsoft HCK (Har
 === Test Requirements and Recommendations ===
 : '''storage:'''
 :# VM Client image should be at least 30GB.
+:# Set UNSAFE_CACHE=on for fast VM installation from iso
+   Note, if host fail during installation with UNSAFE_CACHE=on it might end with corrupted VM image.
 :# HCK "Crashdump Support Test" requires Client VM internet connection in order to load debug symbols from Microsoft Symbol Server (http://msdl.microsoft.com/download/symbols).
 :# If "Disk Stress" or/and "Disk Verification" tests fails with Performance counters warnings on Client. Update registry performance counters values, run in admin command prompt next two commands:
    lodctr /r
