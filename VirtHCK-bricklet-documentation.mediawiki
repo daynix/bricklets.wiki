@@ -68,21 +68,21 @@ VirtHCK bricklet is a set of Bourne shell scripts for running Microsoft HCK (Har
 # Pack and put to archive directory.
 === Checklist for a new client VM ===
 # Install a pair of VMs with target OS (VMs to be installed separately, not copied).
-# Set IP addresses for control adapters (Client 1 - '''192.168.100.2''', '''Client 2 - 192.168.100.3'''). Possibly, set IPv6 addresses as well (Client 1 - '''2001:470:27:37e::2''', Client 2 - '''2001:470:27:37e::3''').
+# Set IP addresses for control adapters (Client 1 - '''192.168.100.2''', Client 2 - '''192.168.100.3'''). Possibly, set IPv6 addresses as well (Client 1 - '''2001:470:27:37e::2''', Client 2 - '''2001:470:27:37e::3''').
 # Disable windows firewall.
 # Make all network connections work/private.
 # Disable windows update.
 # Rename control network '''Control_e1000'''.
 # Disable screen savers, auto-locking etc.
 # Enable automatic reboot and kernel memory dump on bugcheck.
-# Map '''\\HCK-Studio\Share''' as a network drive '''(Z:)'''.
-# Create device manager icon on desktop.
 # Activate computers (Uncomment the variable '''WORLD_NET_IFACE''' in the '''run_hck_client.sh''' script to give client machines access to the Internet).
 # Rename computers (Client 1 - '''CL1-~OS~''', Client 2 - '''CL2-~OS~'''). Instead of the suggested reboot, shut the machines down, and run '''hck.sh''' again, so that the machines will have internet access for activation. Do not forget to comment back '''WORLD_NET_IFACE''' in '''run_hck_client.sh''' afterward, and re-run again before testing.
 # Install HCK client SW from \\HCK-STUDIO\HCKInstall\Client\setup.exe
 # Install test signing certificates (64-bit OSes) by script '''guest_tools/install_cert.bat'''.
 # Install drivers for the device being tested
-# Run at least one test and verify it passes ('''Important''': at this stage HCK creates additional users and configures automatic login, make sure this stage passes before moving to further steps).
+# Run at least one test and verify it passes ('''Important:''' at this stage HCK creates additional users and configures automatic login, make sure this stage passes before moving to further steps).
+# Map '''\\HCK-Studio\Share''' as a network drive '''(Z:)'''.
+# Create device manager icon on desktop.
 # Pack and put to archive directory.
 === Test Requirements and Recommendations ===
 
