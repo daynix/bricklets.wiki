@@ -79,9 +79,9 @@ VirtHCK bricklet is a set of Bourne shell scripts for running Microsoft HCK (Har
 # Rename computers (Client 1 - '''CL1-~OS~''', Client 2 - '''CL2-~OS~'''). Instead of the suggested reboot, shut the machines down, and run '''hck.sh''' again, so that the machines will have internet access for activation. Do not forget to comment back '''WORLD_NET_IFACE''' in '''run_hck_client.sh''' afterward, and re-run again before testing.
 # Install HCK client SW from \\HCK-STUDIO\HCKInstall\Client\setup.exe
 # Install test signing certificates (64-bit OSes) by script '''guest_tools/install_cert.bat'''.
-# Install drivers for the device being tested
+# Install the drivers for the device being tested.
 # Run at least one test and verify it passes ('''Important:''' at this stage HCK creates additional users and configures automatic login, make sure this stage passes before moving to further steps).
-# Map '''\\HCK-Studio\Share''' as a network drive '''(Z:)'''.
+# Map '''\\HCK-STUDIO\Share''' as a network drive '''(Z:)'''.
 # Create device manager icon on desktop.
 # Pack and put to archive directory.
 === Test Requirements and Recommendations ===
