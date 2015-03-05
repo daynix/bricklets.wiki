@@ -64,7 +64,7 @@ VirtHCK bricklet is a set of Bourne shell scripts for running Microsoft HCK (Har
 # Rename computer to HCK-STUDIO.
 # Activate OS.
 # Install HCK according to MS recommendations http://msdn.microsoft.com/en-us/library/windows/hardware/jj123537.aspx
-# Install the HCK Filters from here: https://msdn.microsoft.com/en-us/library/windows/hardware/hh998024.aspx, extract the UpdateFilters.sql file from the downloaded .cab archive, put it under the '''C:\Program Files (x86)\Windows Kits\'''\<version\>'''\Hardware Certification Kit\Controller''' directory (\<version\> = HCK version) and run the updatefilters.exe file there.
+# Install the HCK Filters from here: https://msdn.microsoft.com/en-us/library/windows/hardware/hh998024.aspx, extract the UpdateFilters.sql file from the downloaded .cab archive, put it under the '''C:\Program Files (x86)\Windows Kits\'''[version]'''\Hardware Certification Kit\Controller''' directory ([version] = HCK version) and run the updatefilters.exe file there.
 # Pack and put to archive directory.
 === Checklist for a new client VM ===
 # Install a pair of VMs with target OS (VMs to be installed separately, not copied).
