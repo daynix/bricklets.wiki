@@ -68,7 +68,7 @@ VirtHCK bricklet is a set of Bourne shell scripts for running Microsoft HCK (Har
 # Pack and put to archive directory.
 === Checklist for a new client VM ===
 # Install a pair of VMs with target OS (VMs to be installed separately, not copied).
-# Minimal amount of RAM should be 1 GB for non-server versions of Windows, and 4 GB for server versions. At least 4 GB is recommended in any case.
+# Minimal amount of RAM should be 4 GB.
 # Set IP addresses for control adapters (Client 1 - '''192.168.100.2''', Client 2 - '''192.168.100.3'''). Possibly, set IPv6 addresses as well (Client 1 - '''2001:470:27:37e::2''', Client 2 - '''2001:470:27:37e::3''').
 # Disable windows firewall.
 # Make all network connections work/private.
