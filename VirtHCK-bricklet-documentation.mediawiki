@@ -87,7 +87,7 @@ VirtHCK bricklet is a set of Bourne shell scripts for running Microsoft HCK (Har
 # Pack and put to archive directory.
 
 === VirtHCK Setup Automation and Remote Testing ===
-It is possible to automate the setup of the machines and to run the tests remotely, or from the host machine. For more information, please read the documentation of [RemoteHCK](https://github.com/daynix/bricklets/tree/master/VirtHCK/guest_tools/RemoteHCK).
+It is possible to automate the setup of the machines and to run the tests remotely, or from the host machine. For more information, please read the documentation of RemoteHCK: https://github.com/daynix/bricklets/tree/master/VirtHCK/guest_tools/RemoteHCK.
 
 === Test Requirements and Recommendations ===
 
