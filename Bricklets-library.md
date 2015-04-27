@@ -8,8 +8,6 @@
 
 * **[[CSteps|CSteps bricklet documentation]]** - Forget about initialization/cleaning up correctness issues
 
-* **[[VirtHCK|VirtHCK bricklet documentation]]** - QEMU-KVM Virtual environment for Microsoft HCK tests
-
 * **[[StorMeter|StorMeter bricklet documentation]]** - Perl script for Guest storage devices performance measuring and comparison
 
 ### Bricklets we are going to publish
