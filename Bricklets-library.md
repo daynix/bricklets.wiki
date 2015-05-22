@@ -1,4 +1,4 @@
-### Bricklets already published
+### Bricklets WiKi
 
 * **[[VSLinux|VSLinux bricklet documentation]]** - Use Visual Studio for Linux development
 
