@@ -92,7 +92,6 @@ It becomes easy with the "VS for Linux" bricklet. Just download/clone/checkout t
 # Enjoy VSLinux!
 
 === Future directions ===
-# Native Visual Studio 11 support
 # Create Visual Studio wizard that will perform integration and project creation automatically
 
 === Known issues ===
