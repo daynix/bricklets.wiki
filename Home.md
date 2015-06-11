@@ -1,6 +1,8 @@
-Daynix Bricklets is a set of tools meant to simplify some routine software development tasks.
+**Daynix Bricklets:**
 
-Bricklets published so far:
+    Set of tools meant to simplify some routine software development tasks.
+
+**Bricklets published so far:**
 
 * **[[VSLinux|VSLinux bricklet documentation]]** - Use Visual Studio for Linux development
 
