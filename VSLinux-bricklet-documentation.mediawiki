@@ -95,7 +95,7 @@ It becomes easy with the "VS for Linux" bricklet. Just download/clone/checkout t
 # Create Visual Studio wizard that will perform integration and project creation automatically
 
 === Special cases ===
-==== [[Using VSLinux to navigate Linux kernel source]] ====
+==== # [[Using VSLinux to navigate Linux kernel source]] ====
 
 === Known issues ===
 # Visual Studio does not see target system includes
