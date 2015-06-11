@@ -6,4 +6,4 @@
 
 * **[[CSteps|CSteps bricklet documentation]]** - Forget about initialization/cleaning up correctness issues in C
 
-* **[[StorMeter|StorMeter bricklet documentation]]** - Perl script for Guest storage devices performance measuring and comparison
+* **[[StorMeter|StorMeter bricklet documentation]]** - Storage devices performance measuring and comparison
