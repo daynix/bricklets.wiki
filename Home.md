@@ -1,3 +1,7 @@
+Daynix Bricklets is a set of tools meant to simplify some routine software development tasks.
+
+Bricklets published so far:
+
 * **[[VSLinux|VSLinux bricklet documentation]]** - Use Visual Studio for Linux development
 
 * **[[LeakMon|LeakMon bricklet documentation]]** - Monitor application/driver resource leaks
