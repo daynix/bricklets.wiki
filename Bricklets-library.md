@@ -1,5 +1,3 @@
-### Bricklets WiKi
-
 * **[[VSLinux|VSLinux bricklet documentation]]** - Use Visual Studio for Linux development
 
 * **[[LeakMon|LeakMon bricklet documentation]]** - Monitor allocation and release of resources in application or kernel mode driver
